@@ -42,13 +42,13 @@ El código fue estructurado siguiendo el principio de "Separation of Concerns" (
 Ruta para desarrollo local:
 
 ```bash
-# Instalar dependencias del árbol de paquetes
+# Instalar dependencias
 npm install
 
-# Levantar ambiente de desarrollo con Hot Module Replacement (HMR)
+# Ejecutar para Desarrollo
 npm run dev
 
-# Empaquetado y transpilación a ESBuild estático para producción
+# Ejecutar para Producción
 npm run build
 ```
 
